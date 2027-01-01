@@ -1,0 +1,32 @@
+/* ここから下の2つは、動きに使う（消さない） */
+#input-error {
+    color: #c62828;
+}
+
+#keyword.error {
+    outline: 2px solid #c62828;
+}
+
+/* ここから下は、あなたの見た目（自由に書く） */
+body {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 16px;
+    font-family: sans-serif;
+    background: #fff8f0;
+}
+
+h1 {
+    color: #d2691e;
+}
+
+.card {
+    background: #ffffff;
+    border-left: 6px solid #d2691e;
+    padding: 8px 16px;
+    margin: 8px 0;
+}
+
+.card h3 {
+    margin: 4px 0;
+}

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ねこ太郎の自己紹介</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>ねこ太郎の自己紹介</h1>
+        <nav>
+            <a href="#favorite">好きなもの</a>
+            <a href="#schedule">1週間の予定</a>
+            <a href="#form">感想を送る</a>
+            <a href="#ask">質問コーナー</a>
+        </nav>
+    </header>
+    <main>
+        <p>名古屋に住んでいる1年生です。休日はゲームをしています。</p>
+        <img src="img/kuroneko-02-02.png" width="200" alt="黒ねこの絵">
+
+        <h2 id="favorite">好きなもの</h2>
+        <input type="text" id="filter-word" placeholder="しぼりこむ言葉">
+        <div id="recommend"></div>
+
+        <h2>休日の過ごし方</h2>
+        <ol>
+            <li>昼まで寝る</li>
+            <li>ラーメンを食べに行く</li>
+            <li>夜はゲームをする</li>
+        </ol>
+
+        <h2 id="schedule">1週間の予定</h2>
+        <table>
+            <tr>
+                <th>月曜日</th>
+                <td>HTMLプログラミング</td>
+            </tr>
+            <tr>
+                <th>火曜日</th>
+                <td>アルバイト</td>
+            </tr>
+            <tr>
+                <th>水曜日</th>
+                <td>プログラミング言語</td>
+            </tr>
+        </table>
+
+        <h2 id="form">このページの感想を送る</h2>
+        <form method="get">
+            <dl>
+                <dt><label for="visitor-name">お名前</label></dt>
+                <dd><input type="text" id="visitor-name" name="visitor-name" required maxlength="10" placeholder="ねこ太郎"></dd>
+                <dt>いちばんよかったところ</dt>
+                <dd>
+                    <label><input type="radio" name="best" value="photo">写真</label>
+                    <label><input type="radio" name="best" value="list">好きなもの</label>
+                    <label><input type="radio" name="best" value="table">予定の表</label>
+                </dd>
+                <dt><label for="comment">感想</label></dt>
+                <dd><textarea id="comment" name="comment" rows="4"></textarea></dd>
+            </dl>
+            <button type="submit">送信する</button>
+        </form>
+
+        <h2 id="ask">質問コーナー</h2>
+        <p>名前を入れて、ボタンを押してください。</p>
+        <input type="text" id="guest-name">
+        <button id="greet-button">あいさつする</button>
+        <p>質問を入れて、ボタンを押してください。</p>
+        <form id="ask-form">
+            <label for="city">天気を聞く町</label>
+            <select id="city">
+                <option value="">選んでください</option>
+                <option value="名古屋">名古屋</option>
+                <option value="東京">東京</option>
+                <option value="大阪">大阪</option>
+                <option value="札幌">札幌</option>
+            </select>
+            <input type="text" id="question" name="question">
+            <button id="ask-button">質問する</button>
+        </form>
+        <p id="input-error"></p>
+        <p id="char-count">0文字</p>
+        <p id="sent-count">送った回数：0回</p>
+        <button id="clear-button">会話を消す</button>
+        <p id="reply"></p>
+        <div id="log"></div>
+    </main>
+    <footer>© 2026 ねこ太郎</footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
